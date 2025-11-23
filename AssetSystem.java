@@ -184,7 +184,7 @@ public class AssetSystem {
     //VIEW MATERIAL
     private void viewAllMaterials() {
     System.out.println("\n===== Materials ======");
-    System.out.println("\nID|  Title  |  Author  |Date of Publication| Publisher |  Copies  |");
+    System.out.println("\nID |  Title  |  Author  | Date of Publication | Publisher |  Copies  |");
 
         if (materials.size() == 0) {
             System.out.println("No materials.");
